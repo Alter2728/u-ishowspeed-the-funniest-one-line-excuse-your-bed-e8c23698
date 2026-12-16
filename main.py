@@ -9,7 +9,7 @@ with the bounty criteria verbatim and in order. The local model
 was unavailable, so the heuristic fallback scored this line
 highest at 82/100. The bed speaks like a smug lawyer: the 2 AM
 doomscroll becomes evidence, the blanket becomes a custody
-arrangement, and getting up becomes legally impossible.
+arrangement, and getting up becomes legally impossible before coffee.
 """
 
 import os
